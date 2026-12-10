@@ -1,12 +1,11 @@
 {
   "name": "tribujus",
   "displayName": "TribuJus",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Fundamentação da peça com o voto vencedor, pesquisa de jurisprudência brasileira com inteiro teor, jurimetria do acervo, súmulas e temas com a situação da fonte e conferência das citações de uma petição, pelo conector TribuJus. Nada é citado sem ter vindo da ferramenta.",
   "author": {
     "name": "NR Tecnologia · TribuJus"
   },
-  "license": "CC-BY-NC-4.0",
   "keywords": [
     "jurisprudencia",
     "jurimetria",
