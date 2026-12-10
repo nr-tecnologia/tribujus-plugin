@@ -48,4 +48,4 @@ Abra uma issue neste repositório ou use a página Suporte do site do TribuJus.
 
 ## Licença
 
-CC BY-NC 4.0.
+Creative Commons Atribuição-NãoComercial.
