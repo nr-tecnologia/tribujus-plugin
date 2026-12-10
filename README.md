@@ -4,11 +4,9 @@ Jurisprudência brasileira com inteiro teor e jurimetria real dentro do Claude. 
 
 Publicado por NR Tecnologia · TribuJus.
 
-## Instalar
+## Como começar
 
-1. No Claude (web, desktop ou celular), abra a página Plugins, procure **TribuJus** e adicione.
-2. Na aba Conectores do plugin, conecte o TribuJus e entre com o e-mail da sua conta TribuJus (ou crie a conta na hora; o plano gratuito tem 5 consultas por mês). Quem já usa o conector TribuJus continua com a mesma conta, o mesmo plano e o mesmo saldo.
-3. No Claude Code: `/plugin install tribujus`.
+Na aba Conectores do plugin, conecte o TribuJus e entre com o e-mail da sua conta TribuJus (ou crie a conta na hora; o plano gratuito tem 5 consultas por mês). Quem já usa o conector TribuJus continua com a mesma conta, o mesmo plano e o mesmo saldo.
 
 Depois é só pedir a tarefa em português, que o Claude aciona a receita certa. As receitas também podem ser chamadas pelo nome, com o prefixo `tribujus:`.
 
@@ -34,19 +32,19 @@ Depois é só pedir a tarefa em português, que o Claude aciona a receita certa.
 
 ## O que o plugin executa e acessa
 
-- O plugin é só texto (receitas) e a referência ao conector remoto `https://www.tribujus.com.br/api/mcp`. Não tem hooks, scripts nem servidor local.
-- As perguntas de pesquisa (tese, tribunal, filtros, números de súmula ou de artigo) e os ids dos julgados abertos vão para o TribuJus pelo conector, com login OAuth na sua conta TribuJus.
+- O plugin é só texto (receitas) e a ligação com o conector remoto do TribuJus. Não executa nenhum código no seu computador.
+- As perguntas de pesquisa (tese, tribunal, filtros, números de súmula ou de artigo) e os ids dos julgados abertos vão para o TribuJus pelo conector, com login na sua conta TribuJus.
 - Cada pesquisa, leitura de inteiro teor, consulta de súmula ou de lei consome uma consulta do seu plano. Consultar o saldo não consome.
 - A fundamentação da peça e a conferência de citações enviam ao TribuJus só os dados de cada citação (tribunal, número, tese), não o texto inteiro da peça; a minuta é lida na sua sessão do Claude. Evite pôr nome de cliente ou de parte nas perguntas.
-- O TribuJus registra o uso da própria ferramenta para cobrança e suporte, pelo prazo de 6 meses, conforme a política de privacidade em https://www.tribujus.com.br/privacidade. O TribuJus não tem acesso ao restante das suas conversas no Claude.
+- O TribuJus registra o uso da própria ferramenta para cobrança e suporte, pelo prazo de 6 meses, conforme a política de privacidade do TribuJus (resumo no arquivo PRIVACY deste repositório; texto completo na página Privacidade do site do TribuJus). O TribuJus não tem acesso ao restante das suas conversas no Claude.
 
 ## Privacy / Privacidade
 
-[Privacy policy / Política de privacidade](https://www.tribujus.com.br/privacidade)
+Veja o arquivo PRIVACY deste repositório. O texto completo está na página Privacidade do site do TribuJus.
 
 ## Suporte
 
-https://www.tribujus.com.br/suporte
+Abra uma issue neste repositório ou use a página Suporte do site do TribuJus.
 
 ## Licença
 

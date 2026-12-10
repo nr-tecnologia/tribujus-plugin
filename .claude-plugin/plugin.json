@@ -1,7 +1,7 @@
 {
   "name": "tribujus",
   "displayName": "TribuJus",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Fundamentação da peça com o voto vencedor, pesquisa de jurisprudência brasileira com inteiro teor, jurimetria do acervo, súmulas e temas com a situação da fonte e conferência das citações de uma petição, pelo conector TribuJus. Nada é citado sem ter vindo da ferramenta.",
   "author": {
     "name": "NR Tecnologia · TribuJus"
@@ -14,6 +14,5 @@
     "direito-brasileiro",
     "precedentes",
     "inteiro-teor"
-  ],
-  "homepage": "https://www.tribujus.com.br/mcp"
+  ]
 }

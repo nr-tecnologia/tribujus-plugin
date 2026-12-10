@@ -5,7 +5,7 @@ description: Explica o que o TribuJus faz no Claude, mostra o plano e o saldo de
 
 # Primeiros passos com o TribuJus
 
-Receita para orientar quem acabou de instalar o plugin ou quer saber o saldo.
+Receita para orientar quem está começando a usar o TribuJus ou quer saber o saldo.
 
 ## Passo a passo
 
@@ -23,5 +23,5 @@ Receita para orientar quem acabou de instalar o plugin ou quer saber o saldo.
 ## Regras
 
 - Não prometa cobertura que a ferramenta não confirmou. A cobertura de cada tribunal (período, o que tem e o que falta) vem no `aviso_cobertura` de cada julgado e na recusa da própria jurimetria.
-- Não invente preço, plano, prazo ou promoção. Se a pergunta for sobre planos e preços, indique a página de planos do TribuJus (https://www.tribujus.com.br/planos) e repasse só o que a ferramenta devolveu.
+- Não invente preço, plano, prazo ou promoção. Se a pergunta for sobre planos e preços, indique a página Planos do site do TribuJus e repasse só o que a ferramenta devolveu.
 - Não afirme o que o advogado quer; descreva o que a ferramenta mostra.
